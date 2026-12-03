@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------------
+# PGMate – Flutter project configuration
+# Run `flutter pub get` after changing anything in this file.
+# ---------------------------------------------------------------------
+name: pgmate
+description: "PGMate - The PG app where photos, Wi-Fi, noise and deposits are verified by real residents' phones."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.44.0"   # camera 0.12 / noise_meter 6 need 3.44+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- State management & navigation ---
+  flutter_riverpod: ^2.6.1   # providers: screens read data from here
+  go_router: ^14.8.1         # URL-style navigation + login redirects
+
+  # --- Backend (database, login, file storage, realtime) ---
+  supabase_flutter: ^2.18.3
+
+  # --- Phone hardware used by the 3 novelty features ---
+  camera: ^0.12.2            # in-app camera (gallery uploads are blocked)
+  geolocator: ^14.0.2        # GPS: "am I physically at this PG?"
+  connectivity_plus: ^7.0.0  # is the phone on Wi-Fi (not mobile data)?
+  http: ^1.6.0               # downloads a test file to measure Wi-Fi speed
+  noise_meter: ">=5.0.2 <7.0.0"  # microphone level in decibels
+  permission_handler: ^11.4.0    # runtime permission prompt for the mic
+
+  # --- Maps & misc ---
+  flutter_map: ^8.3.0        # OpenStreetMap map (no API key needed)
+  latlong2: ^0.9.1           # LatLng type used by flutter_map
+  url_launcher: ^6.3.1       # "Call owner" button
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
