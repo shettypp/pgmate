@@ -192,5 +192,5 @@ Security check: walk more than 100 m from the PG and try a photo or test. The ap
 B.Tech Computer Science and Engineering, RV University, Bengaluru
 Faculty guide: Prof. Rakesh Kumar
 
-[LinkedIn](www.linkedin.com/in/prajna-shetty-9525ps) | [GitHub](https://github.com/shettypp)
+[LinkedIn](https://www.linkedin.com/in/prajna-shetty-9525ps) | [GitHub](https://github.com/shettypp)
 
