@@ -6,14 +6,12 @@ PGMate is an Android app (Flutter + Supabase) that helps students find paying-gu
 
 Built for the Mobile Application Development course (CS4330) at RV University, Bengaluru.
 
-<!-- Add 3-4 screenshots in docs/screenshots/ and uncomment:
 <p align="center">
-  <img src="docs/screenshots/truth-meter.png" width="22%" />
-  <img src="docs/screenshots/search.png" width="22%" />
-  <img src="docs/screenshots/map.png" width="22%" />
-  <img src="docs/screenshots/blocked-408m.png" width="22%" />
+  <img src="docs/screenshots/truth_meters.jpeg" width="22%" />
+  <img src="docs/screenshots/map.jpeg" width="22%" />
+  <img src="docs/screenshots/wifi_speedtest.jpeg" width="22%" />
+  <img src="docs/screenshots/access_blocked.jpeg" width="22%" />
 </p>
--->
 
 ## The problem
 
