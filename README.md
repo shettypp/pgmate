@@ -158,13 +158,6 @@ flutter test        # 18 unit tests
 
 Security check: walk more than 100 m from the PG and try a photo or test. The app blocks it, and the database rejects it as well.
 
-## Demo accounts
-
-<!-- Fill in after creating them in your own Supabase project, or delete this section. -->
-| Role | Email | Password |
-|---|---|---|
-| Student | `student.demo@example.com` | `change-me` |
-| Owner | `owner.demo@example.com` | `change-me` |
 
 ## Troubleshooting
 
@@ -203,6 +196,3 @@ Faculty guide: Prof. Rakesh Kumar
 
 [LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
 
-## License
-
-Add a license before making the repository public (for example MIT). If you choose not to, the code is "all rights reserved" by default.
